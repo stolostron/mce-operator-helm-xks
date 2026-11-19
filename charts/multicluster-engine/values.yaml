@@ -35,8 +35,8 @@ operand_images:
   cluster_api_provider_aws: quay.io/stolostron/cluster-api-aws-controller@sha256:22a57cf5b74d0692025f0b0f57c5f28f8b492ea13295e9101b63f57766ffff38
   cluster_api_provider_azure: quay.io/stolostron/cluster-api-provider-azure@sha256:f6e780adc1bf3fe64303fcb8c5d080ab639e62c62d0577a1bbae5b5f5bfa393d
   cluster_api_provider_kubevirt: quay.io/stolostron/cluster-api-provider-kubevirt@sha256:44f8bb72b975456d4151a88a560fc525ad6f4da7968a38e94a86b6dd77d3c543
-  cluster_api_provider_openshift_assisted_bootstrap: quay.io/stolostron/cluster-api-provider-openshift-assisted-bootstrap@sha256:4629e45d1aff8cbe26804f7aa3497a47202247b8628c081b1ce18b338a870ef1
-  cluster_api_provider_openshift_assisted_control_plane: quay.io/stolostron/cluster-api-provider-openshift-assisted-control-plane@sha256:f633d9e9dd8d1f8807c67c1a633b69c5ce94978f3e035e453eda985588976c35
+  cluster_api_provider_openshift_assisted_bootstrap: quay.io/edge-infrastructure/cluster-api-bootstrap-provider-openshift-assisted:5.1
+  cluster_api_provider_openshift_assisted_control_plane: quay.io/edge-infrastructure/cluster-api-controlplane-provider-openshift-assisted:5.1
   cluster_curator_controller: quay.io/stolostron/cluster-curator-controller@sha256:34226153cb2528cd2ca080c7ce0ddae309adb5e01ce424df9427ba0858138c0b
   cluster_image_set_controller: quay.io/stolostron/cluster-image-set-controller@sha256:913ec2a891eb34ed48479cd55052b29ea691136af5d1a135f06b3b744cde67e0
   cluster_permission: quay.io/stolostron/cluster-permission@sha256:b20b2872504d51fee41d5c823f47dca9285abc0b7f73d09f930f13e6b5901ae8
