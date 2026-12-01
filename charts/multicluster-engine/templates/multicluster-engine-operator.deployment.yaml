@@ -112,7 +112,6 @@ spec:
         volumeMounts:
         - mountPath: /tmp/k8s-webhook-server/serving-certs
           name: cert
-          readOnly: true
       imagePullSecrets:
       - name: open-cluster-management-image-pull-credentials
       securityContext:
@@ -123,7 +122,6 @@ spec:
       terminationGracePeriodSeconds: 10
       volumes:
       - name: cert
-        secret:
-          defaultMode: 420
-          secretName: multicluster-engine-operator-webhook
+        emptyDir:
+          medium: Memory
 status: {}
