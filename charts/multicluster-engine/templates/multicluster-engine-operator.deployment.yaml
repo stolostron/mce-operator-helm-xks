@@ -122,6 +122,18 @@ spec:
       terminationGracePeriodSeconds: 10
       volumes:
       - name: cert
+        {{- if include "multicluster-engine.utils.isOCP" . }}
+        # On OCP, the webhook Service's service.beta.openshift.io/serving-cert-secret-name
+        # annotation makes service-ca-operator populate this Secret, and kubelet projects it
+        # into local files for the webhook server to read — this path never needed a write.
+        secret:
+          defaultMode: 420
+          secretName: multicluster-engine-operator-webhook
+        {{- else }}
+        # On non-OCP there is no service-ca-operator: the operator's own cert-rotation
+        # controller must generate the cert and write it locally itself (DumpServingCertSecret),
+        # which requires a writable mount — a read-only Secret volume can never satisfy that.
         emptyDir:
           medium: Memory
+        {{- end }}
 status: {}
