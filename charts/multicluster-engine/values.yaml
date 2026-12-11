@@ -25,7 +25,7 @@ operand_images:
   assisted_installer_agent: quay.io/stolostron/assisted-installer-agent@sha256:fde26d9783ccea2447639db99f53d0838220ae3552cf46a987b623e24ab49f14
   assisted_installer_controller: quay.io/stolostron/assisted-installer-controller@sha256:514e70047e1a247d9a38dbf7fcc640516dd778be0c9dce4a22ca111cb992c1c4
   assisted_service_8: quay.io/stolostron/assisted-service-el8@sha256:cf74584450c01be6bc3a25d0a31fb39df536eaf67deb9253b5408a664befb373
-  assisted_service_9: quay.io/stolostron/assisted-service@sha256:4aeb2529d781e3805d3b7946d4b42c5f8ef0ef1e54d722fe0556f7d407694cfa
+  assisted_service_9: quay.io/stolostron/assisted-service@sha256:5cf6d306957c189c524864a0c0d803471a6a14089c2978b1bcb8cd454942cbcb
   aws_encryption_provider: quay.io/stolostron/aws-encryption-provider@sha256:83f11e28004fcbb31d7ec6c34ef2d2ec7dd8fc175c5e0135f6ace9894c65bfd0
   backplane_must_gather: quay.io/stolostron/backplane-must-gather@sha256:080272c1fe5abbba4be740b357be350f8630fcac1d086df60e40a6572c748516
   backplane_operator: quay.io/stolostron/backplane-operator@sha256:58173119df910fbdea7213523460164ffd685a0eaa5ed5b3add94e687e4a2292
